@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+    text-align: center;
+    
+}
+
+:root {
+    --main-color: #fff;
+    --second-color:#009688;
+    --third-color:#8BC34A;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(45deg, var(--second-color), var(--third-color));
+}
+
+main {
+    width: 350px;
+    background-color: var(--main-color);
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0px 0px 30px -5px black;
+    position: relative;
+}
+
+h1 {
+    background-image: linear-gradient(45deg, var(--second-color), var(--third-color));
+    color: transparent;
+    background-clip: text;
+    -webkit-background-clip: text;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+main > p {
+    color: var(--second-color);
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.PriceCon {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 10px 0;
+    margin-bottom: 15px;
+}
+
+.PriceCon span {
+    display: inline-block;
+    width: 120px;
+    background-color: var(--second-color);
+    padding: 10px;
+    color: var(--main-color);
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+.PriceCon input {
+    width: 120px;
+    color: var(--second-color);
+    border-radius: 5px;
+    border: 2px solid var(--second-color);
+    caret-color: var(--second-color);
+    font-weight: 600;
+}
+
+.PriceCon input::-webkit-outer-spin-button,
+.PriceCon input::-webkit-inner-spin-button {
+    appearance: none;
+}
+
+.PriceCon input:focus {
+    outline: none;
+}
+
+.sliderCon {
+    width: 100%;
+    height: 8px;
+    border: 1px solid;
+    border-radius: 7px;
+    position: relative;
+}
+
+.slider {
+    height: 100%;
+    background-image: linear-gradient(90deg, var(--second-color), var(--third-color));
+    border-radius: 5px;
+    position: absolute;
+    right: 0;
+    left: 0;
+}
+
+.range {
+    position: relative;
+    background-color: transparent;
+}
+
+.range input {
+    width: calc(100% + 12px);
+    appearance: none;
+    pointer-events: none;
+    background: none;
+    position: absolute;
+    top: -12px;
+    left: -6px;
+}
+
+.range input::-webkit-slider-thumb {
+    appearance: none;
+    background-image: linear-gradient(90deg, var(--second-color), var(--third-color));
+    width: 15px;
+    height: 15px;border-radius: 50%;
+    border: 1px solid;
+    pointer-events: auto;
+    cursor: pointer;
+}
+
+.note {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0px 0px 20px -5px black;
+    background-color: var(--main-color);
+    color: var(--second-color);
+    font-weight: bold;
+    position: absolute;
+    left: 50%;
+    bottom: -70px;
+    transform: translate(-50%, 0);
+    transition: all 0.3s;
+    opacity: 0;
+}
+
+.note span {
+    color: var(--third-color);
+    font-weight: bold;
+    font-size: 20px;
+}
